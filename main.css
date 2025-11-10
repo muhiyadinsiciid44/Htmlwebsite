@@ -64,6 +64,84 @@ main section h2 {
     margin-bottom: 10px;
 }
 
+/* Lap Section Styles */
+.lap-section {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.lap-section h2 {
+    color: #007bff;
+    margin-bottom: 20px;
+}
+
+.timer-display {
+    font-size: 48px;
+    font-weight: bold;
+    color: #333;
+    margin: 20px 0;
+    font-family: 'Courier New', monospace;
+}
+
+.timer-controls {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.timer-controls button {
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.timer-controls button:hover {
+    background-color: #0056b3;
+}
+
+.timer-controls button:active {
+    transform: scale(0.98);
+}
+
+.lap-times {
+    margin-top: 30px;
+}
+
+.lap-times h3 {
+    color: #007bff;
+    margin-bottom: 15px;
+}
+
+#lapList {
+    list-style: none;
+    padding: 0;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+#lapList li {
+    background-color: #f8f9fa;
+    border: 1px solid #e9ecef;
+    border-radius: 3px;
+    padding: 10px;
+    margin: 5px 0;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Courier New', monospace;
+}
+
 footer {
     text-align: center;
     padding: 10px;
@@ -75,5 +153,22 @@ footer {
 @media screen and (max-width: 600px) {
     body {
         background-color: green;
+    }
+    
+    .lap-section {
+        margin: 20px 10px;
+        padding: 20px;
+    }
+    
+    .timer-display {
+        font-size: 36px;
+    }
+    
+    .timer-controls {
+        flex-direction: column;
+    }
+    
+    .timer-controls button {
+        width: 100%;
     }
 }
